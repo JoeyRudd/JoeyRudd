@@ -1,6 +1,6 @@
 # Joey Rudd
 
-I'm a computer science student at York University in Toronto, graduating in May 2027. I build small,
+I'm a computer science student at York University in Toront. I build small,
 useful apps and care about how they feel to use. These are the two I'm working on.
 
 ## [Cadent](https://github.com/JoeyRudd/cadent)
