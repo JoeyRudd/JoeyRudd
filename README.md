@@ -1,59 +1,37 @@
 # Joey Rudd
 
-Honours Bachelor of Computer Science student at York University (Expected May 2027)  
-Interested in fullstack development and AI applications.  
+I'm a computer science student at York University in Toronto, graduating in May 2027. I build small,
+useful apps and care about how they feel to use. These are the two I'm working on.
+
+## [Cadent](https://github.com/JoeyRudd/cadent)
+
+<p>
+<a href="https://github.com/JoeyRudd/cadent">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/cadent-hero-dark.png">
+    <img src="images/cadent-hero-light.png" alt="Cadent on two phones: today's planned run, and the week so far against the plan">
+  </picture>
+</a>
+</p>
+
+A running coach for my half-marathon training. It compares my plan with what my Garmin recorded and
+flags long runs that jump too far. It runs on my own server, and Claude can connect to it.
+
+`Next.js` `TypeScript` `SQLite` `Python` `Docker`
+
+## [Float](https://github.com/JoeyRudd/float)
+
+<p>
+<a href="https://github.com/JoeyRudd/float">
+  <img src="images/float-hero.png" alt="Float: music, volume, timers and files in a notch on your Windows desktop">
+</a>
+</p>
+
+A floating notch for Windows, a bit like the iPhone's Dynamic Island. It's native Rust with no web
+view, and uses 9 to 15 MB of RAM on my PC. [Download it](https://github.com/JoeyRudd/float/releases/latest).
+
+`Rust` `Direct2D` `DirectComposition` `Win32`
 
 ---
 
-## Skills
-
-### Programming Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logoColor=white)
-![RISC--V](https://img.shields.io/badge/RISC--V-3A75BD?style=for-the-badge&logo=riscv&logoColor=white)
-
-### Frameworks & Libraries
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=for-the-badge&logo=jetbrains&logoColor=white)
-![Unix](https://img.shields.io/badge/Unix-000000?style=for-the-badge&logo=unix&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
----
-
-## Projects
-
-### AI Fitness Coaching App (hypertrofit)
-- Full-stack web app built with Vue 3 and FastAPI for personalized nutrition and hypertrophy coaching.  
-- Implemented a Retrieval-Augmented Generation pipeline with scikit-learn and Gemini to improve AI accuracy.  
-- Deployed with frontend on Netlify and backend on Railway.  
-
-### Adventures of Croak (Godot 2D Platformer)
-- Developed a 2D platformer in Godot with custom movement mechanics such as wall-jump, slide, and double jump.  
-- Implemented enemy AI, collectibles, HUD, menus, and particle effects.  
-- Designed and playtested levels for balanced difficulty and accessibility.  
-
----
-
-## Awards
-- Lassonde Entrance Scholarship  
-- York University Entrance Scholarship  
-
----
-
-## Contact
-- Email: [emailjoeyrudd@gmail.com](mailto:emailjoeyrudd@gmail.com)  
-- Phone: 289-772-8081  
-- GitHub: [github.com/JoeyRudd](https://github.com/JoeyRudd)  
-- LinkedIn: [linkedin.com/in/joeyrudd](https://www.linkedin.com/in/joey-rudd-21764b250/)  
+[LinkedIn](https://www.linkedin.com/in/joey-rudd-21764b250/) · [Email](mailto:emailjoeyrudd@gmail.com)
